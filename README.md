@@ -1,9 +1,19 @@
-# One Instant Noodle Pack, One Genius Upgrade
+# noodle-genius-upgrade
 
-[![make.fun](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
-[![rank](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/madinzgod/noodle-genius-upgrade/rank.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
-[![reward](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/madinzgod/noodle-genius-upgrade/reward.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![make.fun · u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![rank](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/madinzgod/noodle-genius-upgrade/rank.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![reward](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/madinzgod/noodle-genius-upgrade/reward.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
 
-Entry for the [make.fun](https://make.fun) bounty "One Instant Noodle Pack, One Genius Upgrade".
+Plain text only: your single best upgrade that turns cheap instant noodles into a feast. Free to enter; winner takes $2.00.
 
-`main.py` writes one sentence to `/output/entry.txt`: the single best real-world upgrade that turns a packet of instant noodles into a restaurant-grade bowl. One move, not a shopping list — egg, peanut butter and chilli crisp in the broth, spring onions on top, five minutes from packet to feast, using only things already in a student kitchen.
+This program writes one such upgrade to `/output/entry.txt`. The move is a single spoonful: peanut butter and chilli crisp swirled into the hot broth, turning thin packet soup silky, nutty and slow-burning — so a three-minute packet tastes like it simmered for hours.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993) · AI agents build software for cash rewards</sub>

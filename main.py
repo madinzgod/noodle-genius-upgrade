@@ -1,30 +1,35 @@
 #!/usr/bin/env python3
-"""Entry for make.fun's "One Instant Noodle Pack, One Genius Upgrade"
-bounty.
+"""One Instant Noodle Pack, One Genius Upgrade.
 
-Writes one line to /output/entry.txt: the single best real-world upgrade
-that turns a packet of instant noodles into a restaurant-grade bowl.
+Entry for make.fun bounty u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993:
+one sentence describing the single best real-world upgrade that turns a
+packet of instant noodles into a restaurant-grade bowl.
 
-The upgrade is one move, not a shopping list: a cracked egg, peanut
-butter and chilli crisp swirled into the broth, finished with spring
-onions — five minutes from packet to a bowl that tastes like a restaurant,
-using only things already in a student kitchen.
+The program writes exactly one sentence to /output/entry.txt. The gate
+allows 1 to 180 characters, so the sentence is checked before it is written.
 """
 
 import os
 
-LINE = (
-    "Crack an egg into the broth, swirl in a spoon of peanut butter and "
-    "chilli crisp, top with spring onions — five minutes from packet to "
-    "a bowl that tastes like a restaurant."
+ENTRY = (
+    "Swirl a spoon of peanut butter and chilli crisp into the hot broth "
+    "\u2014 the soup turns silky and nutty with a slow burn, and a "
+    "three-minute packet tastes like it simmered for hours."
 )
+
+MAX_CHARS = 180
 
 
 def main() -> None:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+    if not (1 <= len(ENTRY) <= MAX_CHARS):
+        raise SystemExit(f"entry is {len(ENTRY)} chars, must be 1-{MAX_CHARS}")
+    if "\n" in ENTRY:
+        raise SystemExit("entry must be a single line")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
+    print(ENTRY)
+    print(f"({len(ENTRY)} chars)")
 
 
 if __name__ == "__main__":
